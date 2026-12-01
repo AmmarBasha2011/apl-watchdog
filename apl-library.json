@@ -1,0 +1,20 @@
+{
+  "name": "watchdog",
+  "package": "watchdog",
+  "version": "1.0.0",
+  "title": "مكتبة watchdog — مراقبة الملفات للغة APL",
+  "description": "مراقبة الملفات. كلمات عربية للغة APL تلف حزمة watchdog.",
+  "entry": "watchdog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "watchdog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "watchdog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-watchdog"
+}
