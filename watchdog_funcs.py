@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة watchdog لـ APL.
 
-مراقبة الملفات.
+مكتبة watchdog — مراقبة الملفات للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية watchdog، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -44,7 +44,6 @@ WATCHDOG_FUNCS = {
     "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ديسباتش_يفينتس": "watchdog.observers.api.BaseObserver.dispatch_events",
     "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ستشيدول": "watchdog.observers.api.BaseObserver.schedule",
     "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_عند_ثريد_إيقاف": "watchdog.observers.api.BaseObserver.on_thread_stop",
-    "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_عند_ثريد_بدء": "watchdog.observers.api.BaseObserver.on_thread_start",
     "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ونستشيدول": "watchdog.observers.api.BaseObserver.unschedule",
     "واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ونستشيدول_كل": "watchdog.observers.api.BaseObserver.unschedule_all",
     "واتش_دوج_وبسيرفيرس_ابي_وبسيرفيد_واتش": "watchdog.observers.api.ObservedWatch",
@@ -63,13 +62,25 @@ WATCHDOG_FUNCS = {
     "واتش_دوج_وبسيرفيرس_بولينج_بولينج_يميتير_عند_ثريد_بدء": "watchdog.observers.polling.PollingEmitter.on_thread_start",
     "واتش_دوج_وبسيرفيرس_بولينج_بولينج_يميتير_كويوي_يفينتس": "watchdog.observers.polling.PollingEmitter.queue_events",
     "واتش_دوج_وبسيرفيرس_وبسيرفير_نوع": "watchdog.observers.ObserverType",
+    "واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير": "watchdog.observers.inotify_buffer.InotifyBuffer",
+    "واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_أغلق": "watchdog.observers.inotify_buffer.InotifyBuffer.close",
+    "واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_اقرأ_يفينت": "watchdog.observers.inotify_buffer.InotifyBuffer.read_event",
+    "واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_شغّل": "watchdog.observers.inotify_buffer.InotifyBuffer.run",
+    "واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_عند_ثريد_إيقاف": "watchdog.observers.inotify_buffer.InotifyBuffer.on_thread_stop",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي": "watchdog.observers.inotify_c.Inotify",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_أضف_واتش": "watchdog.observers.inotify_c.Inotify.add_watch",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_أغلق": "watchdog.observers.inotify_c.Inotify.close",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_احذف_واتش": "watchdog.observers.inotify_c.Inotify.remove_watch",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_اقرأ_يفينتس": "watchdog.observers.inotify_c.Inotify.read_events",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_امسح_موف_ريكوردس": "watchdog.observers.inotify_c.Inotify.clear_move_records",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_ريميمبير_موف_فروم_يفينت": "watchdog.observers.inotify_c.Inotify.remember_move_from_event",
+    "واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_ساورك_فور_موف": "watchdog.observers.inotify_c.Inotify.source_for_move",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_كونستانتس": "watchdog.observers.inotify_c.InotifyConstants",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_يفينت": "watchdog.observers.inotify_c.InotifyEvent",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_يفينت_ستروكت": "watchdog.observers.inotify_c.InotifyEventStruct",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_فول_يميتير": "watchdog.observers.inotify.InotifyFullEmitter",
+    "واتش_وبسيرفيرس_ينوتيفي_ينوتيفي_فول_يميتير_كويوي_يفينتس": "watchdog.observers.inotify.InotifyFullEmitter.queue_events",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير": "watchdog.observers.inotify.InotifyObserver",
-    "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير_ستشيدول": "watchdog.observers.inotify.InotifyObserver.schedule",
-    "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير_عند_ثريد_إيقاف": "watchdog.observers.inotify.InotifyObserver.on_thread_stop",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير": "watchdog.observers.inotify.InotifyEmitter",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير_جلب_يفينت_ماسك_فروم_صفّي": "watchdog.observers.inotify.InotifyEmitter.get_event_mask_from_filter",
     "واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير_عند_ثريد_إيقاف": "watchdog.observers.inotify.InotifyEmitter.on_thread_stop",
@@ -119,6 +130,7 @@ WATCHDOG_FUNCS = {
     "واتش_دوج_وتيلس_يفينت_ديباونسير_يفينت_ديباونسير_شغّل": "watchdog.utils.event_debouncer.EventDebouncer.run",
     "واتش_دوج_وتيلس_يفينت_ديباونسير_يفينت_ديباونسير_هاندل_يفينت": "watchdog.utils.event_debouncer.EventDebouncer.handle_event",
     "واتش_دوج_يفينتس_باتيرن_ماتشينج_يفينت_هاندلير": "watchdog.events.PatternMatchingEventHandler",
+    "واتش_يفينتس_باتيرن_ماتشينج_يفينت_هاندلير_ديسباتش": "watchdog.events.PatternMatchingEventHandler.dispatch",
     "واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير": "watchdog.events.LoggingEventHandler",
     "واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير_عند_ديليتيد": "watchdog.events.LoggingEventHandler.on_deleted",
     "واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير_عند_كريتيد": "watchdog.events.LoggingEventHandler.on_created",
@@ -134,6 +146,7 @@ WATCHDOG_FUNCS = {
     "واتش_دوج_يفينتس_دير_موديفيد_يفينت": "watchdog.events.DirModifiedEvent",
     "واتش_دوج_يفينتس_دير_موفيد_يفينت": "watchdog.events.DirMovedEvent",
     "واتش_دوج_يفينتس_ريجيكس_ماتشينج_يفينت_هاندلير": "watchdog.events.RegexMatchingEventHandler",
+    "واتش_يفينتس_ريجيكس_ماتشينج_يفينت_هاندلير_ديسباتش": "watchdog.events.RegexMatchingEventHandler.dispatch",
     "واتش_دوج_يفينتس_ملف_ديليتيد_يفينت": "watchdog.events.FileDeletedEvent",
     "واتش_دوج_يفينتس_ملف_سيستيم_موفيد_يفينت": "watchdog.events.FileSystemMovedEvent",
     "واتش_دوج_يفينتس_ملف_سيستيم_يفينت": "watchdog.events.FileSystemEvent",
@@ -228,12 +241,12 @@ WATCHDOG_CONSTS = {
     "واتش_دوج_يفينتس_TYPE_تشيكينج": "watchdog.events.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['watchdog', 'watchdog.events', 'watchdog.observers', 'watchdog.observers.api', 'watchdog.observers.inotify', 'watchdog.observers.inotify_c', 'watchdog.observers.inotify_move_event_grouper', 'watchdog.observers.polling', 'watchdog.tricks', 'watchdog.utils', 'watchdog.utils.backwards_compat', 'watchdog.utils.bricks', 'watchdog.utils.delayed_queue', 'watchdog.utils.dirsnapshot', 'watchdog.utils.echo', 'watchdog.utils.event_debouncer', 'watchdog.utils.patterns', 'watchdog.utils.platform', 'watchdog.utils.process_watcher', 'watchdog.utils.statx', 'watchdog.version', 'watchdog.watchmedo']
+IMPORT_MODULES = ['watchdog', 'watchdog.events', 'watchdog.observers', 'watchdog.observers.api', 'watchdog.observers.inotify', 'watchdog.observers.inotify_buffer', 'watchdog.observers.inotify_c', 'watchdog.observers.polling', 'watchdog.tricks', 'watchdog.utils', 'watchdog.utils.bricks', 'watchdog.utils.delayed_queue', 'watchdog.utils.dirsnapshot', 'watchdog.utils.echo', 'watchdog.utils.event_debouncer', 'watchdog.utils.patterns', 'watchdog.utils.platform', 'watchdog.utils.process_watcher', 'watchdog.version', 'watchdog.watchmedo']
 IMPORT_CHECK = r"(?<![\w.])(?:watchdog)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 WATCHDOG_HELP = [
-    "# watchdog - مراقبة الملفات",
+    "# watchdog - مكتبة watchdog — مراقبة الملفات للغة APL",
 ]
 
 _WATCHDOG_TOKEN = re.compile(
