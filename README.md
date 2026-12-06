@@ -24,7 +24,7 @@ pip install watchdog
 
 ## الكلمات اللي بتضيفها
 
-**214 عنصراً عربياً** (الدوال: 144، الثوابت: 70).
+**227 عنصراً عربياً** (الدوال: 157، الثوابت: 70).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -63,7 +63,6 @@ pip install watchdog
 | `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ديسباتش_يفينتس` | `watchdog.observers.api.BaseObserver.dispatch_events` | دالة |
 | `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ستشيدول` | `watchdog.observers.api.BaseObserver.schedule` | دالة |
 | `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_عند_ثريد_إيقاف` | `watchdog.observers.api.BaseObserver.on_thread_stop` | دالة |
-| `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_عند_ثريد_بدء` | `watchdog.observers.api.BaseObserver.on_thread_start` | دالة |
 | `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ونستشيدول` | `watchdog.observers.api.BaseObserver.unschedule` | دالة |
 | `واتش_دوج_وبسيرفيرس_ابي_أساس_وبسيرفير_ونستشيدول_كل` | `watchdog.observers.api.BaseObserver.unschedule_all` | دالة |
 | `واتش_دوج_وبسيرفيرس_ابي_وبسيرفيد_واتش` | `watchdog.observers.api.ObservedWatch` | دالة |
@@ -82,13 +81,25 @@ pip install watchdog
 | `واتش_دوج_وبسيرفيرس_بولينج_بولينج_يميتير_عند_ثريد_بدء` | `watchdog.observers.polling.PollingEmitter.on_thread_start` | دالة |
 | `واتش_دوج_وبسيرفيرس_بولينج_بولينج_يميتير_كويوي_يفينتس` | `watchdog.observers.polling.PollingEmitter.queue_events` | دالة |
 | `واتش_دوج_وبسيرفيرس_وبسيرفير_نوع` | `watchdog.observers.ObserverType` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير` | `watchdog.observers.inotify_buffer.InotifyBuffer` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_أغلق` | `watchdog.observers.inotify_buffer.InotifyBuffer.close` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_اقرأ_يفينت` | `watchdog.observers.inotify_buffer.InotifyBuffer.read_event` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_شغّل` | `watchdog.observers.inotify_buffer.InotifyBuffer.run` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_بوفير_ينوتيفي_بوفير_عند_ثريد_إيقاف` | `watchdog.observers.inotify_buffer.InotifyBuffer.on_thread_stop` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي` | `watchdog.observers.inotify_c.Inotify` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_أضف_واتش` | `watchdog.observers.inotify_c.Inotify.add_watch` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_أغلق` | `watchdog.observers.inotify_c.Inotify.close` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_احذف_واتش` | `watchdog.observers.inotify_c.Inotify.remove_watch` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_اقرأ_يفينتس` | `watchdog.observers.inotify_c.Inotify.read_events` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_امسح_موف_ريكوردس` | `watchdog.observers.inotify_c.Inotify.clear_move_records` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_ريميمبير_موف_فروم_يفينت` | `watchdog.observers.inotify_c.Inotify.remember_move_from_event` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_ساورك_فور_موف` | `watchdog.observers.inotify_c.Inotify.source_for_move` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_كونستانتس` | `watchdog.observers.inotify_c.InotifyConstants` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_يفينت` | `watchdog.observers.inotify_c.InotifyEvent` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ك_ينوتيفي_يفينت_ستروكت` | `watchdog.observers.inotify_c.InotifyEventStruct` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_فول_يميتير` | `watchdog.observers.inotify.InotifyFullEmitter` | دالة |
+| `واتش_وبسيرفيرس_ينوتيفي_ينوتيفي_فول_يميتير_كويوي_يفينتس` | `watchdog.observers.inotify.InotifyFullEmitter.queue_events` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير` | `watchdog.observers.inotify.InotifyObserver` | دالة |
-| `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير_ستشيدول` | `watchdog.observers.inotify.InotifyObserver.schedule` | دالة |
-| `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_وبسيرفير_عند_ثريد_إيقاف` | `watchdog.observers.inotify.InotifyObserver.on_thread_stop` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير` | `watchdog.observers.inotify.InotifyEmitter` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير_جلب_يفينت_ماسك_فروم_صفّي` | `watchdog.observers.inotify.InotifyEmitter.get_event_mask_from_filter` | دالة |
 | `واتش_دوج_وبسيرفيرس_ينوتيفي_ينوتيفي_يميتير_عند_ثريد_إيقاف` | `watchdog.observers.inotify.InotifyEmitter.on_thread_stop` | دالة |
@@ -138,6 +149,7 @@ pip install watchdog
 | `واتش_دوج_وتيلس_يفينت_ديباونسير_يفينت_ديباونسير_شغّل` | `watchdog.utils.event_debouncer.EventDebouncer.run` | دالة |
 | `واتش_دوج_وتيلس_يفينت_ديباونسير_يفينت_ديباونسير_هاندل_يفينت` | `watchdog.utils.event_debouncer.EventDebouncer.handle_event` | دالة |
 | `واتش_دوج_يفينتس_باتيرن_ماتشينج_يفينت_هاندلير` | `watchdog.events.PatternMatchingEventHandler` | دالة |
+| `واتش_يفينتس_باتيرن_ماتشينج_يفينت_هاندلير_ديسباتش` | `watchdog.events.PatternMatchingEventHandler.dispatch` | دالة |
 | `واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير` | `watchdog.events.LoggingEventHandler` | دالة |
 | `واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير_عند_ديليتيد` | `watchdog.events.LoggingEventHandler.on_deleted` | دالة |
 | `واتش_دوج_يفينتس_تسجيل_يفينت_هاندلير_عند_كريتيد` | `watchdog.events.LoggingEventHandler.on_created` | دالة |
@@ -153,6 +165,7 @@ pip install watchdog
 | `واتش_دوج_يفينتس_دير_موديفيد_يفينت` | `watchdog.events.DirModifiedEvent` | دالة |
 | `واتش_دوج_يفينتس_دير_موفيد_يفينت` | `watchdog.events.DirMovedEvent` | دالة |
 | `واتش_دوج_يفينتس_ريجيكس_ماتشينج_يفينت_هاندلير` | `watchdog.events.RegexMatchingEventHandler` | دالة |
+| `واتش_يفينتس_ريجيكس_ماتشينج_يفينت_هاندلير_ديسباتش` | `watchdog.events.RegexMatchingEventHandler.dispatch` | دالة |
 | `واتش_دوج_يفينتس_ملف_ديليتيد_يفينت` | `watchdog.events.FileDeletedEvent` | دالة |
 | `واتش_دوج_يفينتس_ملف_سيستيم_موفيد_يفينت` | `watchdog.events.FileSystemMovedEvent` | دالة |
 | `واتش_دوج_يفينتس_ملف_سيستيم_يفينت` | `watchdog.events.FileSystemEvent` | دالة |
